@@ -7,4 +7,5 @@ If no need to reset you avd because you had an error
 `avd env new`
 
 Generate Random 13 character string
+
 `head /dev/urandom | tr -dc 'A-Z0-9' | head -c 13`
